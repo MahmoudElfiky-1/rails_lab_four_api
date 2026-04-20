@@ -1,0 +1,161 @@
+	
+info	
+_postman_id	"c42b10b2-c59e-4481-97dc-90e3d07dee9e"
+name	"Rails_Api"
+schema	"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+_exporter_id	"43876755"
+item	
+0	
+name	"create user"
+request	
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n    "name":"Ali"\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://127.0.0.1:3000/users"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"users"
+response	[]
+1	
+name	"get all users"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+auth	
+type	"noauth"
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	'{\n    "name":"Ali"\n}'
+url	
+raw	"http://127.0.0.1:3000/users"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"users"
+response	[]
+2	
+name	"update user"
+request	
+auth	
+type	"noauth"
+method	"PUT"
+header	[]
+body	
+mode	"raw"
+raw	'{\n    "name":"Ali++"\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://127.0.0.1:3000/users/3"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"users"
+1	"3"
+response	[]
+3	
+name	"delete user"
+request	
+method	"GET"
+header	[]
+response	[]
+4	
+name	"create post"
+request	
+auth	
+type	"noauth"
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "First Post",\n    "body": "Hello Rails API",\n    "user_id": 1\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://127.0.0.1:3000/posts"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"posts"
+response	[]
+5	
+name	"get all posts"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+auth	
+type	"noauth"
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	'{\n    "name":"Ali"\n}'
+url	
+raw	"http://127.0.0.1:3000/posts"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"posts"
+response	[]
+6	
+name	"update post"
+request	
+auth	
+type	"noauth"
+method	"PUT"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "First Post++",\n    "body": "Hello Rails API",\n    "user_id": 1\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://127.0.0.1:3000/posts/1"
+protocol	"http"
+host	
+0	"127"
+1	"0"
+2	"0"
+3	"1"
+port	"3000"
+path	
+0	"posts"
+1	"1"
+response	[]
